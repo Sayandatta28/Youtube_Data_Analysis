@@ -32,12 +32,12 @@ The project is implemented in **Google Colab** and uses **Pandas** for data hand
 ---
 
 ## 📂 Project Structure
-
+```text
 YouTube-Data-Analysis/
 │
 ├── YouTube Data Analysis Using YouTube API.ipynb
 ├── README.md
-
+```
 
 ---
 
