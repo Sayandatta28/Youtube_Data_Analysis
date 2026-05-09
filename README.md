@@ -45,7 +45,7 @@ YouTube-Data-Analysis/
 
 ### 1. Clone the Repository
 
-bash
+```bash
 git clone https://github.com/your-username/youtube-data-analysis.git
 cd youtube-data-analysis
 
